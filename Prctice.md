@@ -1,4 +1,4 @@
-Main heading # 
+Heading 1# 
 |S1.no|Name|Division|
 |-----|-----|-----|
 |1|megha|B|
